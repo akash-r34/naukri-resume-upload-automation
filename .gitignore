@@ -1,0 +1,19 @@
+# Secrets - never commit
+config.ini
+
+# Logs
+logs/
+*.log
+
+# Generated dated resumes
+naukri_resumes/
+
+# Saved browser session (contains your login session)
+.browser_profile/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
